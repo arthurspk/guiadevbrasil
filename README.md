@@ -318,6 +318,7 @@
 - [Bundlephobia](https://bundlephobia.com) - Descubra o custo de adicionar um pacote npm ao seu pacote
 - [Refactoring Guru](https://refactoring.guru/pt-br/design-patterns) - Padrões de projetos "Design patterns"
 - [DevDocs](https://devdocs.io/) - DevDocs combina várias documentações de API em uma interface rápida, organizada e pesquisável.
+- [Orkas](https://orkas.ai/open-source-ai-agent-orchestration/?lang=pt&source=gh_guiadevbrasil) - Aplicativo desktop de código aberto para organizar projetos locais e coordenar agentes de programação como Codex e Claude Code.
 - [HTML Validator](https://www.freeformatter.com/html-validator.html) - Validação de arquivo HTML
 - [HTML 5 Test](https://html5test.com/index.html) - Testa arquivos HTML5
 - [Image Slide Maker](https://imageslidermaker.com/v2) - Ferramenta de geração gratuita do Image Slider Maker
