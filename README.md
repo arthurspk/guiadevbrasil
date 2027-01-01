@@ -479,6 +479,7 @@
 - [Interfacer](https://interfacer.xyz/) - Recursos para criação de interfaces
 - [Interfaces.pro](https://interfaces.pro/) - Inspiração para interfaces
 - [Invision](https://www.invisionapp.com/) - Software de design para projetos
+- [LightCanvas AI](https://lightcanvasai.com/pt/) - Gere imagens com IA grátis, sem cadastro, e baixe o PNG sem marca d’água para usar nas suas interfaces
 - [Lottie](https://lottiefiles.com/) - Animações em after effects via json
 - [Luna](https://github.com/OfficialMarinho/luna) - Framework CSS brasileiro
 - [Material-UI](https://material-ui.com/) - Um framework de interface de usuário para React
